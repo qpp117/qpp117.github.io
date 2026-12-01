@@ -1,4 +1,4 @@
----
+<img width="415" height="67" alt="image" src="https://github.com/user-attachments/assets/c8c24107-28bf-49a2-a4d4-4b74034ef03a" />---
 permalink: /
 title: ""
 excerpt: ""
@@ -24,6 +24,11 @@ I am looking for any form of academic cooperation. If you are interested in coll
 
 <span class='anchor' id='publications'></span>
 # Publications  <span style="font-size: 0.5em; font-weight: normal; background-color: #f3f3f3; color: #777; padding: 1px 5px; border-radius: 4px;">* Corresponding author</span>
+<img src='https://img.shields.io/badge/AAAI%2027-4C81ED'/> [Collaborative Repetition Amplification: A Failure Mode in Token-Level Multi-Model Collaboration]()
+
+Xiyu Zeng, Yuxin Liu, Zhirun Zheng, **Pengpeng Qiao**, Zhetao Li 
+- The AAAI Conference on Artificial Intelligence (AAAI 2027), CCF-A
+
 <img src='https://img.shields.io/badge/TACO%2026-4C81ED'/> [Efficient Learned Hierarchical Storage for Dynamic Graphs]()
 
 **Pengpeng Qiao**, Zhiwei Zhang, Xinzhou Wang, Zhetao Li, Xiaochun Cao, Yang Cao
@@ -217,3 +222,14 @@ Kaigui Bian, Yangbin Zhang, **Pengpeng Qiao**, Zhetao Li
   - Registration Chair, Session Chair, The 21st International Conference on Advanced Data Mining and Applications  ([ADMA](https://adma2025.github.io/organisation_committee.html)) 2025.
   - Social Media <span style="font-family: Arial, Helvetica, sans-serif;">&amp;</span> Publicity Chair, The 12th IEEE International Conference on Cloud and Big Data Computing ([CBDCom](https://cyber-science.org/2026/cbdcom/organization/)) 2026.
 
+# Academic Award
+- *2026.11*, IEEE CS Japan Chapter Young Author Award 2026.
+- *2026.10*, NeurIPS 2026 Top Reviewer Award.
+- *2026.10*, NeurIPS 2026 Financial Assistance Award.
+- *2026.08*, CCSB 2026 Best Paper Award.
+- *2025.12*, ADC 2025 Best Paper Award.
+- *2025.11*, CBD 2025 2025 Outstanding Service Award.
+- *2025.10*, ADMA 2025 Outstanding Service Award.
+- *2025.08*, VLDB 2025 SPEND Travel Award.
+- *2024.12*, ADC 2024 Service Excellence Award.
+- *2019.12*, Globecom 2019 Best Conference Paper Award of TCBD.
