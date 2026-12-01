@@ -24,6 +24,11 @@ I am looking for any form of academic cooperation. If you are interested in coll
 
 <span class='anchor' id='publications'></span>
 # Publications  <span style="font-size: 0.5em; font-weight: normal; background-color: #f3f3f3; color: #777; padding: 1px 5px; border-radius: 4px;">* Corresponding author</span>
+<img src='https://img.shields.io/badge/AAAI%2027-4C81ED'/> [Collaborative Repetition Amplification: A Failure Mode in Token-Level Multi-Model Collaboration]()
+
+Xiyu Zeng, Yuxin Liu, Zhirun Zheng, **Pengpeng Qiao**, Zhetao Li 
+- The AAAI Conference on Artificial Intelligence (AAAI 2027), CCF-A
+
 <img src='https://img.shields.io/badge/TACO%2026-4C81ED'/> [Efficient Learned Hierarchical Storage for Dynamic Graphs]()
 
 **Pengpeng Qiao**, Zhiwei Zhang, Xinzhou Wang, Zhetao Li, Xiaochun Cao, Yang Cao
