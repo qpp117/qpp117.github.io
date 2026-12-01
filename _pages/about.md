@@ -222,7 +222,6 @@ Kaigui Bian, Yangbin Zhang, **Pengpeng Qiao**, Zhetao Li
   - Publicity Chair, The 19th International Conference on Provable and Practical Security ([ProvSec](https://sulab-sever.u-aizu.ac.jp/provsec2025/committee.html)) 2025.
   - Registration Chair, Session Chair, The 21st International Conference on Advanced Data Mining and Applications  ([ADMA](https://adma2025.github.io/organisation_committee.html)) 2025.
   - Social Media <span style="font-family: Arial, Helvetica, sans-serif;">&amp;</span> Publicity Chair, The 12th IEEE International Conference on Cloud and Big Data Computing ([CBDCom](https://cyber-science.org/2026/cbdcom/organization/)) 2026.
-  - *2019.12*, Globecom 2019 Best Conference Paper Award of TCBD.
 
 - *Academic Awards* 
   - *2026.11*, IEEE CS Japan Chapter Young Author Award 2026.
@@ -234,3 +233,4 @@ Kaigui Bian, Yangbin Zhang, **Pengpeng Qiao**, Zhetao Li
   - *2025.10*, ADMA 2025 Outstanding Service Award.
   - *2025.08*, VLDB 2025 SPEND Travel Award.
   - *2024.12*, ADC 2024 Service Excellence Award.
+  - *2019.12*, Globecom 2019 Best Conference Paper Award of TCBD.
