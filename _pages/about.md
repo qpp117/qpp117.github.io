@@ -1,4 +1,4 @@
-<img width="415" height="67" alt="image" src="https://github.com/user-attachments/assets/c8c24107-28bf-49a2-a4d4-4b74034ef03a" />---
+---
 permalink: /
 title: ""
 excerpt: ""
@@ -7,6 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
+<img width="415" height="67" alt="image" src="https://github.com/user-attachments/assets/c8c24107-28bf-49a2-a4d4-4b74034ef03a" />
 
 {% if site.google_scholar_stats_use_cdn %}
 {% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
