@@ -224,7 +224,7 @@ Kaigui Bian, Yangbin Zhang, **Pengpeng Qiao**, Zhetao Li
   - Social Media <span style="font-family: Arial, Helvetica, sans-serif;">&amp;</span> Publicity Chair, The 12th IEEE International Conference on Cloud and Big Data Computing ([CBDCom](https://cyber-science.org/2026/cbdcom/organization/)) 2026.
   - *2019.12*, Globecom 2019 Best Conference Paper Award of TCBD.
 
-- *Organizing Committee Member* 
+- *Academic Awards* 
   - *2026.11*, IEEE CS Japan Chapter Young Author Award 2026.
   - *2026.10*, NeurIPS 2026 Top Reviewer Award.
   - *2026.10*, NeurIPS 2026 Financial Assistance Award.
