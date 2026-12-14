@@ -195,6 +195,7 @@ Kaigui Bian, Yangbin Zhang, **Pengpeng Qiao**, Zhetao Li
 
 <span class='anchor' id='invited-talks'></span>
 # Talks
+- *2026.12*, Attending NeurIPS 2026 about our two papers: 'FedAbA' and 'RAEM', Sydney, Australia.
 - *2026.10*, Invited talk at NEXUS Workshop, ICICS 2026 Conference: '*Federated LoRA under Heterogeneous Ranks*', Fukui, Japan.
 - *2026.08*, Attending KDD 2026 about our two papers: 'FedRAHi' and 'Faico', Jeju, South Korea.
 - *2026.07*, Oral presentation at DAC 2026 about our paper: '*LHGStore: An In-Memory Learned Graph Storage for Fast Updates and Analytics*', Los Angeles, USA.
@@ -224,7 +225,7 @@ Kaigui Bian, Yangbin Zhang, **Pengpeng Qiao**, Zhetao Li
   - Social Media <span style="font-family: Arial, Helvetica, sans-serif;">&amp;</span> Publicity Chair, The 12th IEEE International Conference on Cloud and Big Data Computing ([CBDCom](https://cyber-science.org/2026/cbdcom/organization/)) 2026.
 
 - *Academic Awards* 
-  - *2026.11*, IEEE CS Japan Chapter Young Author Award 2026.
+  - *2026.11*, [IEEE CS Japan Chapter Young Author Award 2026](https://www.ieee-jp.org/section/tokyo/chapter/C-16/#YAA2026).
   - *2026.10*, NeurIPS 2026 Top Reviewer Award.
   - *2026.10*, NeurIPS 2026 Financial Assistance Award.
   - *2026.08*, CCSB 2026 Best Paper Award.
