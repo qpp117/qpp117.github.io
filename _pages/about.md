@@ -24,6 +24,21 @@ I am looking for any form of academic cooperation. If you are interested in coll
 
 <span class='anchor' id='publications'></span>
 # Publications  <span style="font-size: 0.5em; font-weight: normal; background-color: #f3f3f3; color: #777; padding: 1px 5px; border-radius: 4px;">* Corresponding author</span>
+<img src='https://img.shields.io/badge/ICLR%2027-4C81ED'/> [ParaMoLE: Efficient Tensor-Parallel Fine-Tuning of Mixture of LoRA Experts]()
+
+**Pengpeng Qiao**, Yang Cao, Lingling Zhang, Guo Cheng, Zhiwei Zhang, Ye Yuan, Guoren Wang, Zhetao Li
+- The International Conference on Learning Representations (ICLR 2027), CCF-A
+
+<img src='https://img.shields.io/badge/ICLR%2027-4C81ED'/> [FedCoDi: Directional Coherence for Personalized Federated Low-Rank Adaptation]()
+
+Shujuan Tian, YouJia Deng, Xingxia Dai, Yanchun Li, Yang Cao, **Pengpeng Qiao<sup>*</sup>**
+- The International Conference on Learning Representations (ICLR 2027), CCF-A
+
+<img src='https://img.shields.io/badge/ICLR%2027-4C81ED'/> [FedGOTA: Towards Effective Federated Multi-Agent Collaboration via Graph Optimal-Transport Alignment]()
+
+Xiangkai Zhu, Zhibo Zhou, Yuan Wen, **Pengpeng Qiao**, Wentai Wu, Wen Xia, Saiqin Long
+- The International Conference on Learning Representations (ICLR 2027), CCF-A
+
 <img src='https://img.shields.io/badge/AAAI%2027-4C81ED'/> [Collaborative Repetition Amplification: A Failure Mode in Token-Level Multi-Model Collaboration]()
 
 Xiyu Zeng, Yuxin Liu, Zhirun Zheng, **Pengpeng Qiao**, Zhetao Li 
